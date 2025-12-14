@@ -1,0 +1,7 @@
+objectPath,objectName,objectType,id
+/SYS,API_GK_Connect_DFLT,Connection,aHpgYCO9eWTdejdnKvQQGo
+/SYS,ETL_SHARED_FILES,Connection,0fJvr8xlsYBbFRc5DGn4AQ
+/Explore/GK-INT-PP-ConnectToAuroraNetalogue,mt_ConnectToAuroraNetalogue,MTT,7DGQGplKM0ElOyD3RPpD46
+/Explore,GK-INT-PP-ConnectToAuroraNetalogue,Project,86YoVAKVOwAlFAJFThHhEX
+/Explore/GK-INT-PP-ConnectToAuroraNetalogue,m_ConnectToAuroraNetalogue,DTEMPLATE,8hsIDI02neWjU5vPJJyl43
+/SYS,GKSAG_OP_Win01,AgentGroup,8R3kIMnrzM2ctVxJjLva25

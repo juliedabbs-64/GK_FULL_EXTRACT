@@ -1,0 +1,151 @@
+{
+  "name" : "GK-INT-PP-ConnectToAuroraNetalogue-1765557055182",
+  "sourceOrgId" : "4QSDKSJgqnIg2yfx6nrAIg",
+  "sourceOrgName" : "greene king",
+  "exportedObjects" : [ {
+    "objectGuid" : "aHpgYCO9eWTdejdnKvQQGo",
+    "objectName" : "API_GK_Connect_DFLT",
+    "objectType" : "Connection",
+    "path" : "/SYS",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "0118080B000000000017"
+      },
+      "objectRefs" : [ "8R3kIMnrzM2ctVxJjLva25" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "COMPLETE"
+      }
+    }
+  }, {
+    "objectGuid" : "0fJvr8xlsYBbFRc5DGn4AQ",
+    "objectName" : "ETL_SHARED_FILES",
+    "objectType" : "Connection",
+    "path" : "/SYS",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "0118080B000000000008"
+      },
+      "objectRefs" : [ "8R3kIMnrzM2ctVxJjLva25" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "COMPLETE"
+      }
+    }
+  }, {
+    "objectGuid" : "7DGQGplKM0ElOyD3RPpD46",
+    "objectName" : "mt_ConnectToAuroraNetalogue",
+    "objectType" : "MTT",
+    "path" : "/Explore/GK-INT-PP-ConnectToAuroraNetalogue",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "0118080Z000000000055"
+      },
+      "objectRefs" : [ "aHpgYCO9eWTdejdnKvQQGo", "0fJvr8xlsYBbFRc5DGn4AQ", "8hsIDI02neWjU5vPJJyl43", "8R3kIMnrzM2ctVxJjLva25" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "86YoVAKVOwAlFAJFThHhEX",
+    "objectName" : "GK-INT-PP-ConnectToAuroraNetalogue",
+    "objectType" : "Project",
+    "path" : "/Explore",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : null,
+      "objectRefs" : [ ],
+      "contextAttributes" : [ ],
+      "additionalInfo" : {
+        "description" : "",
+        "contentType" : "Binary",
+        "documentState" : "COMPLETE"
+      }
+    }
+  }, {
+    "objectGuid" : "8hsIDI02neWjU5vPJJyl43",
+    "objectName" : "m_ConnectToAuroraNetalogue",
+    "objectType" : "DTEMPLATE",
+    "path" : "/Explore/GK-INT-PP-ConnectToAuroraNetalogue",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "0118081700000000002H"
+      },
+      "objectRefs" : [ "aHpgYCO9eWTdejdnKvQQGo", "0fJvr8xlsYBbFRc5DGn4AQ" ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : "Extract Data from D365 Connect and write to a CSV which is used for updating email addresses in Netalogue via Aurora. (at the time is was not possible to specify source columns in a mapping task from the D365 source, so a specific mapping was required.)\nCommas are removed from all fields to support the target format. (CSV, not quote delimited).\n\nVersion\t\tDeveloper\t\t\tDev Date\t\tChange reason\n1\t\t\tDamian Wolfe\t\t2023-10-18\t\tInitial Dev",
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  }, {
+    "objectGuid" : "8R3kIMnrzM2ctVxJjLva25",
+    "objectName" : "GKSAG_OP_Win01",
+    "objectType" : "AgentGroup",
+    "path" : "/SYS",
+    "providerName" : null,
+    "metadata" : {
+      "modelVersion" : {
+        "major" : 0,
+        "minor" : 0
+      },
+      "repoInfo" : {
+        "repoHandle" : "01180825000000000002"
+      },
+      "objectRefs" : [ ],
+      "contextAttributes" : [ {
+        "name" : "id",
+        "value" : "@1"
+      } ],
+      "additionalInfo" : {
+        "description" : null,
+        "contentType" : "JSON",
+        "documentState" : "VALID"
+      }
+    }
+  } ]
+}
